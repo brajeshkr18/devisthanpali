@@ -1,0 +1,79 @@
+﻿@model List<DemoModel.ViewModel.ProductViewModel>
+@using ResturantBooking.Utility.Helper;
+@using System.Collections;
+@using Newtonsoft.Json;
+@{
+    Layout = null;
+    string LogId = "0";
+    if (HttpContext.Current.Request.Cookies["ES"] != null)
+    {
+        var jsonData = SecurityHelper.Decrypt(HttpContext.Current.Request.Cookies["ES"]["US"].ToString());
+        Hashtable decryptedData = JsonConvert.DeserializeObject<Hashtable>(jsonData);
+        LogId = Convert.ToString(decryptedData["LogId"]);
+    }
+}
+<style>
+    .btn-category {
+        text-decoration: none;
+        color: black;
+        border: none;
+        padding: 10px 45px;
+        background-color: white;
+    }
+
+    .btn-category-bgcolor {
+        background-color: #6199ff !important;
+        color: white !important;
+    }
+</style>
+<div class="about team">
+    <div class="container">
+        <div class="w3ls-title">
+            <h3 class="agileits-title">Photos</h3>
+          
+            <div class="menu-info" style="width: 90%;">
+                <ul id="myTab" class="nav nav-tabs" role="tablist">
+                    <li role="presentation" class="btnCategory active" id="0">
+                        <button class="btn-category btn-category-bgcolor"> All</button>
+                    </li>
+                    <li role="presentation" class="btnCategory" id="4">
+                        <button class="btn-category"> Shiv temple</button>
+                    </li>
+                    <li role="presentation" class="btnCategory" id="1">
+                        <button class="btn-category">Main temple</button>
+                    </li>
+                    <li role="presentation" class="btnCategory" id="2">
+                        <button class="btn-category"> Devi Maiya temple</button>
+                    </li>
+                    @*<li role="presentation" class="btnCategory" id="3">
+                        <button class="btn-category">Seafood </button>
+                    </li>
+                    <li role="presentation" class="btnCategory" id="5">
+                        <button class="btn-category">Naan </button>
+                    </li>*@
+
+                </ul>
+            </div>
+        </div>
+        <div class="team-row-agileinfo" id="ct">
+            <input type="hidden" id="hdnUserId" value="@LogId" />
+            @foreach (DemoModel.ViewModel.ProductViewModel entity in Model)
+            {
+                <div class="col-md-3 col-sm-6 col-xs-6 team-grids @entity.CategoryId">
+                    <div class="thumbnail team-agileits">
+                        <a href="@Url.Action("ItemDetail", "Home",new { Id=entity.ProductId})">
+                            <img class="img-responsive item-image" src=@entity.ProductImage alt="@entity.ProductName" onerror="this.src='http://indianlotus.co.nz/Assets/Images/UploadImage/0cfc876f-85c2-4904-addb-abe9450ae140.jpg';" />
+                        </a>
+                     
+                        <div class="w3agile-caption" style="position: relative">
+                            <a href="@Url.Action("ItemDetail", "Home",new { Id=entity.ProductId})"><h4>@entity.ProductName</h4></a>
+                            
+                        </div>
+                    </div>
+                </div>
+            }
+            <div class="clearfix"> </div>
+        </div>
+      
+    </div>
+</div>
