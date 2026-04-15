@@ -1,17 +1,15 @@
-﻿using DemoModel.ViewModel;
+﻿using TempleModel.ViewModel;
 using DemoService.Service.ItemService;
 using PagedList;
-using ResturantBooking.Web.Helper;
 using System;
-using System.Collections.Generic;
 using System.Configuration;
 using System.IO;
-using System.Linq;
 using System.Web;
 using System.Web.Mvc;
+using Temple.Web.Helper;
 using Utility;
 
-namespace ResturantBooking.Controllers
+namespace Temple.Controllers
 {
     [CustomAuthorize]
     [RoleAuthorize(AppConstant.RoleAdmin, AppConstant.RoleSuperAdmin)]

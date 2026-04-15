@@ -5,7 +5,7 @@ using System.Text;
 using System.Web.Security;
 
 
-namespace ResturantBooking.Utility.Helper
+namespace Temple.Utility.Helper
 {
     public static class SecurityHelper
     {

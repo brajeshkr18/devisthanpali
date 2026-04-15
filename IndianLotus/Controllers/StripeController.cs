@@ -1,15 +1,13 @@
 ﻿using CarisBrook.Service.UserService;
-using DemoModel.ViewModel;
+using TempleModel.ViewModel;
 using DemoService.Service.ItemService;
 using DemoService.User;
-using ResturantBooking.Web.Helper;
 using Stripe;
 using System;
 using System.Collections.Generic;
 using System.Configuration;
-using System.Linq;
-using System.Web;
 using System.Web.Mvc;
+using Temple.Web.Helper;
 using Utility;
 
 namespace IndianLotus.Controllers

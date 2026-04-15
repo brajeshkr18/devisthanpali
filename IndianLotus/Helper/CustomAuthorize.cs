@@ -1,8 +1,8 @@
-﻿using ResturantBooking.Web.Helper;
+﻿using Temple.Web.Helper;
 using System.Web.Mvc;
 using System.Web.Routing;
 
-namespace ResturantBooking.Web.Helper
+namespace Temple.Web.Helper
 {
 
     public class CustomAuthorize : AuthorizeAttribute

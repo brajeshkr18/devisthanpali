@@ -1,14 +1,13 @@
-﻿using ExpressMapper;
+﻿using Demo.Core.EntityModel;
+using DemoModel.CartModel;
+using TempleModel.ViewModel;
+using ExpressMapper;
 using System;
 using System.Collections.Generic;
 using System.Data;
-using System.Data.SqlClient;
-using System.Linq;
 using System.Data.Entity;
-using Demo.Core.EntityModel;
-using DemoModel.ViewModel;
+using System.Linq;
 using static Utility.Enums;
-using DemoModel.CartModel;
 
 namespace DemoService.Service.ItemService
 {

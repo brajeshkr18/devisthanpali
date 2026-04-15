@@ -1,12 +1,12 @@
 ﻿using CarisBrook.Service.UserService;
-using DemoModel.ViewModel;
-using ResturantBooking.Utility.Helper;
-using ResturantBooking.Web.Helper;
+using TempleModel.ViewModel;
 using System;
 using System.Web.Mvc;
+using Temple.Utility.Helper;
+using Temple.Web.Helper;
 using static Utility.Enums;
 
-namespace ResturantBooking.Controllers
+namespace Temple.Controllers
 {
     //[HandleError]
     public class AccountController : Controller

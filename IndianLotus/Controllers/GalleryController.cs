@@ -1,23 +1,21 @@
 ﻿using CarisBrook.Service.BookingService;
 using CarisBrook.Service.UserService;
-using DemoModel.ViewModel;
+using TempleModel.ViewModel;
 using DemoService.MenuNamespace;
 using DemoService.Service.ItemService;
 using DemoService.User;
 using IndianLotus.Models;
 using PayPal.Api;
-using ResturantBooking.Utility.Helper;
-using ResturantBooking.Web.Helper;
 using System;
 using System.Collections.Generic;
 using System.Configuration;
 using System.IO;
 using System.Linq;
-using System.Web;
 using System.Web.Mvc;
+using Temple.Utility.Helper;
+using Temple.Web.Helper;
 using Utility;
-using System.IO;
-namespace ResturantBooking.Controllers
+namespace Temple.Controllers
 {
     
     public class GalleryController : Controller

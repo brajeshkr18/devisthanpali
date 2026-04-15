@@ -6,7 +6,7 @@ using System.Linq;
 using System.Web;
 using System.Web.Mvc;
 
-namespace ResturantBooking.Controllers
+namespace Temple.Controllers
 {
     public class OrderController : Controller
     {

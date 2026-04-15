@@ -1,7 +1,7 @@
 ﻿using System.Web;
 using System.Web.Mvc;
 
-namespace ResturantBooking
+namespace Temple
 {
     public class FilterConfig
     {

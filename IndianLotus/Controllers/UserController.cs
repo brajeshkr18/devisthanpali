@@ -1,13 +1,13 @@
 ﻿using CarisBrook.Service.UserService;
-using DemoModel.ViewModel;
+using TempleModel.ViewModel;
 using DemoService.MenuNamespace;
 using PagedList;
-using ResturantBooking.Web.Helper;
 using System;
 using System.Web.Mvc;
+using Temple.Web.Helper;
 using Utility;
 
-namespace ResturantBooking.Controllers
+namespace Temple.Controllers
 {
     [CustomAuthorize]
     [RoleAuthorize(AppConstant.RoleAdmin, AppConstant.RoleSuperAdmin)]

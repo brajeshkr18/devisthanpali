@@ -1,4 +1,4 @@
-﻿@model PagedList.IPagedList<DemoModel.ViewModel.UserViewModel>
+﻿@model PagedList.IPagedList<TempleModel.ViewModel.UserViewModel>
 @using PagedList.Mvc;
 @{
     Layout = null;
@@ -18,7 +18,7 @@
         </tr>
     </thead>
     <tbody>
-        @foreach (DemoModel.ViewModel.UserViewModel entity in Model)
+        @foreach (TempleModel.ViewModel.UserViewModel entity in Model)
         {
         <tr>
             <td>@entity.Id</td>

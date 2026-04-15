@@ -1,14 +1,9 @@
 ﻿using Stripe;
-using System;
-using System.Collections.Generic;
 using System.Configuration;
-using System.Linq;
-using System.Web;
 using System.Web.Mvc;
-using System.Web.Optimization;
 using System.Web.Routing;
 
-namespace ResturantBooking
+namespace Temple
 {
     public class MvcApplication : System.Web.HttpApplication
     {

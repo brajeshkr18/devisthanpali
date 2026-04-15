@@ -11,8 +11,8 @@
     <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>IndianLotus</RootNamespace>
-    <AssemblyName>IndianLotus</AssemblyName>
+    <RootNamespace>Temple</RootNamespace>
+    <AssemblyName>Temple</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <MvcBuildViews>false</MvcBuildViews>
     <UseIISExpress>true</UseIISExpress>
@@ -1717,13 +1717,13 @@
     <Folder Include="Views\Stripe\" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\DemoModel\DemoModel.csproj">
+    <ProjectReference Include="..\DemoModel\Temple.Model.csproj">
       <Project>{f69b9d13-9360-4815-aa6c-d42e1e38df28}</Project>
-      <Name>DemoModel</Name>
+      <Name>Temple.Model</Name>
     </ProjectReference>
-    <ProjectReference Include="..\DemoService\DemoService.csproj">
+    <ProjectReference Include="..\DemoService\TempleService.csproj">
       <Project>{f9ecb5ff-5f51-4934-b717-49873879c369}</Project>
-      <Name>DemoService</Name>
+      <Name>TempleService</Name>
     </ProjectReference>
     <ProjectReference Include="..\Utility\Utility.csproj">
       <Project>{55EA5037-AE36-4F87-A2BD-475980734654}</Project>

@@ -1,5 +1,5 @@
-﻿@model List<DemoModel.ViewModel.CartViewModel>
-@using ResturantBooking.Utility.Helper;
+﻿@model List<TempleModel.ViewModel.CartViewModel>
+@using Temple.Utility.Helper;
 @using System.Collections;
 @using Newtonsoft.Json;
 @{
@@ -28,7 +28,7 @@
                     <div role="tabpanel" class="tab-pane fade in active" id="four" aria-labelledby="four-tab">
                         <div class="tab-info">
                             <input type="hidden" id="hdnUserId" value="@LogId" />
-                            @foreach (DemoModel.ViewModel.CartViewModel entity in Model)
+                            @foreach (TempleModel.ViewModel.CartViewModel entity in Model)
                             {
                                string dropdown1=entity.ProductId.ToString()+entity.CartId.ToString()+"flavour";
                         <div class="menu-grids menu-grids-mdl">

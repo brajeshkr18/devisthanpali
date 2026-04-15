@@ -1,5 +1,5 @@
-﻿@model List<DemoModel.ViewModel.ProductViewModel>
-@using ResturantBooking.Utility.Helper;
+﻿@model List<TempleModel.ViewModel.ProductViewModel>
+@using Temple.Utility.Helper;
 @using System.Collections;
 @using Newtonsoft.Json;
 @{
@@ -59,7 +59,7 @@
         </div>
         <div class="team-row-agileinfo" id="ct">
             <input type="hidden" id="hdnUserId" value="@LogId" />
-            @foreach (DemoModel.ViewModel.ProductViewModel entity in Model)
+            @foreach (TempleModel.ViewModel.ProductViewModel entity in Model)
             {
                 <div class="col-md-3 col-sm-6 col-xs-6 team-grids @entity.CategoryId">
                     <div class="thumbnail team-agileits">

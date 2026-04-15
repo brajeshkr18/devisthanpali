@@ -1,4 +1,4 @@
-﻿@model List<DemoModel.ViewModel.UserDetailViewModel>
+﻿@model List<TempleModel.ViewModel.UserDetailViewModel>
 @{
     ViewBag.Title = "MyAddresses";
     Layout = "~/Views/Shared/_HomeLayout.cshtml";
@@ -12,7 +12,7 @@
         <div class="grid_3 grid_4">
             @if (Model.Count > 0)
             {
-                foreach (DemoModel.ViewModel.UserDetailViewModel entity in Model)
+                foreach (TempleModel.ViewModel.UserDetailViewModel entity in Model)
                 {
             <div class="grid_3 grid_4 col-md-4 ">
                 <h3 class="w3ls-hdg">

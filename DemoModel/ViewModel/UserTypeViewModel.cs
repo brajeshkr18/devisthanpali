@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace DemoModel.ViewModel
+namespace TempleModel.ViewModel
 {
     public partial class UserTypeViewModel
     {

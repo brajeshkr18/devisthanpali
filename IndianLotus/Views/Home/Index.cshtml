@@ -1,12 +1,12 @@
-﻿@model List<DemoModel.ViewModel.GalleryViewModel>
-@using ResturantBooking.Web.Helper;
-@using ResturantBooking.Utility.Helper;
+﻿@model List<TempleModel.ViewModel.GalleryViewModel>
+@using Temple.Web.Helper;
+@using Temple.Utility.Helper;
 @using System.Collections;
 @using Newtonsoft.Json;
 @{
     Layout = null;
     ViewBag.Title = "Home Page";
-    List<DemoModel.ViewModel.ProductViewModel> product = (List<DemoModel.ViewModel.ProductViewModel>)ViewBag.AllItems;
+    List<TempleModel.ViewModel.ProductViewModel> product = (List<TempleModel.ViewModel.ProductViewModel>)ViewBag.AllItems;
 }
 <!DOCTYPE html>
 <html lang="en">
@@ -213,7 +213,7 @@
     <div class="specials">
         <!-- Owl-Carousel -->
         <div id="owl-demo" class="owl-carousel text-center">
-            @foreach (DemoModel.ViewModel.GalleryViewModel entity in Model)
+            @foreach (TempleModel.ViewModel.GalleryViewModel entity in Model)
             {
                 <div class="item g1 popup-with-zoom-anim">
                     <img class="lazyOwl" src=@entity.GalleryPath alt="Veg Mores">

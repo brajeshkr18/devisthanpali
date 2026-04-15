@@ -3,9 +3,9 @@ using Newtonsoft.Json;
 using System.Collections;
 using System.Web;
 using CarisBrook.Service.UserService;
-using ResturantBooking.Utility.Helper;
+using Temple.Utility.Helper;
 
-namespace ResturantBooking.Web.Helper
+namespace Temple.Web.Helper
 {
     public class UserAuthenticate
     {

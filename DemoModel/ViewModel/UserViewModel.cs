@@ -1,10 +1,10 @@
-﻿using DemoModel.ViewModel;
+﻿using TempleModel.ViewModel;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Web.Mvc;
 
-namespace DemoModel.ViewModel
+namespace TempleModel.ViewModel
 {
     public class UserViewModel
     {

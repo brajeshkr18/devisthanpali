@@ -1,7 +1,7 @@
 ﻿using System.Web;
 using System.Web.Optimization;
 
-namespace ResturantBooking
+namespace Temple
 {
     public class BundleConfig
     {

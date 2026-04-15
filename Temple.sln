@@ -1,19 +1,19 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 15
-VisualStudioVersion = 15.0.27703.2047
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IndianLotus", "IndianLotus\IndianLotus.csproj", "{18D8955F-E0F9-4458-91E0-2A9D073EABBC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Temple", "IndianLotus\Temple.csproj", "{18D8955F-E0F9-4458-91E0-2A9D073EABBC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DemoService", "DemoService\DemoService.csproj", "{F9ECB5FF-5F51-4934-B717-49873879C369}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TempleService", "DemoService\TempleService.csproj", "{F9ECB5FF-5F51-4934-B717-49873879C369}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DemoModel", "DemoModel\DemoModel.csproj", "{F69B9D13-9360-4815-AA6C-D42E1E38DF28}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Temple.Model", "DemoModel\Temple.Model.csproj", "{F69B9D13-9360-4815-AA6C-D42E1E38DF28}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo.Core", "DemoCore\Demo.Core.csproj", "{267AAC19-34BE-4E2D-A821-177B72BF01DB}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IndianLotusscript", "IndianLotusscript\IndianLotusscript.csproj", "{1F97AE89-F964-4E00-A18E-825E3B0A1727}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TempleScript", "IndianLotusscript\TempleScript.csproj", "{1F97AE89-F964-4E00-A18E-825E3B0A1727}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utility", "Utility\Utility.csproj", "{55EA5037-AE36-4F87-A2BD-475980734654}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo.Core", "..\..\..\..\IndianLotus2.0-master\IndianLotus2.0-master\IndianLotus2.0-master\IndianLotus\DemoCore\Demo.Core.csproj", "{927ACA0A-20F0-4EFB-8C98-4941019D959A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,10 +33,6 @@ Global
 		{F69B9D13-9360-4815-AA6C-D42E1E38DF28}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F69B9D13-9360-4815-AA6C-D42E1E38DF28}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F69B9D13-9360-4815-AA6C-D42E1E38DF28}.Release|Any CPU.Build.0 = Release|Any CPU
-		{267AAC19-34BE-4E2D-A821-177B72BF01DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{267AAC19-34BE-4E2D-A821-177B72BF01DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{267AAC19-34BE-4E2D-A821-177B72BF01DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{267AAC19-34BE-4E2D-A821-177B72BF01DB}.Release|Any CPU.Build.0 = Release|Any CPU
 		{1F97AE89-F964-4E00-A18E-825E3B0A1727}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{1F97AE89-F964-4E00-A18E-825E3B0A1727}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1F97AE89-F964-4E00-A18E-825E3B0A1727}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -45,6 +41,10 @@ Global
 		{55EA5037-AE36-4F87-A2BD-475980734654}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{55EA5037-AE36-4F87-A2BD-475980734654}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{55EA5037-AE36-4F87-A2BD-475980734654}.Release|Any CPU.Build.0 = Release|Any CPU
+		{927ACA0A-20F0-4EFB-8C98-4941019D959A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{927ACA0A-20F0-4EFB-8C98-4941019D959A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{927ACA0A-20F0-4EFB-8C98-4941019D959A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{927ACA0A-20F0-4EFB-8C98-4941019D959A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

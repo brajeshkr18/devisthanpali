@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace ResturantBooking.Controllers
+namespace Temple.Controllers
 {
     internal class UserAuthenticateAttribute : Attribute
     {
